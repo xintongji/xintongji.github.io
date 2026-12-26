@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="format-detection" content="telephone=no">
+  <title>Xintong Ji</title>
+  <link rel="icon" type="image/png" sizes="48x48" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAMAAABg3Am1AAAB9VBMVEVMaXEYKz8RM0QZKkAgMEAaM00YLD8AAAAYK0AYK0AYK0AYK0AXKj8YKz8YK0AeLTwYK0AXLEAYK0AZKz8YKj8ZK0EYK0AZKz8YK0AXK0AYK0AcOTkYK0AYK0AYK0AYKz8YLD8YK0AZLEAYKz8YK0D6+viCjJaQmaL19fSqsbf4+Pbc3+AjNUlNXGsaLUEeMUU1RVgbLUKWnqZPXmz29/VRX24qPE7z8/IpO00ZLEG8wsaJkpx5hI/v8O88TF4vQFLKztHy8/Hi5OQyQ1X3+PZQXm3f4eIwQVTj5ebm6Ok/T2D5+fdxfIhlcX9TYW+utLqdpazQ1NZ4g44vQFPCx8uiqrF+iZPx8vGEjpiRmqPLz9EcLkOcpKwlN0q5vsNveobs7eyyuL1LWWmFj5l9iJI0RVfZ291nc4FcaXc7S106Sly/xMknOU3u7+6jq7JxfYnt7u6nrrU2Rlg5Sltrd4O0ur9EVGRSYG8hM0ewtruzub1MWml3go3BxsotPlDh4+Ofpq7o6ern6ek9TV5VY3GBi5XEyMxodYFDU2RyfomXoKjFyc1we4fs7u1zf4pKWWjAxcksPU/T1tihqbCNlp8kNkodMERIV2eUnKXZ3N3r7OvP0tTw8fBea3mvtbqYoalWY3JpdYLg4uMmOEze4OGrsrfq6+tRIG8ZAAAAJHRSTlMArQ9nEAq1Afjs395t7esR4G+0calms2WsZLYJqGxr3WmraOHz/ttVAAAACXBIWXMAAAsTAAALEwEAmpwYAAACTklEQVR42pWWZUMbQRCGF4hixes+E+iFCAUKCVIKxaFY3d3dnbq7u7e/s7ezd8mSHMnu+yGZnX2fvdlk5RjjmrHEU+KDDPKVePJczJa3vAgU5C/1Cr87BxQ1y03jV4CycvgzykFDheZ8i3QAv4stAi1Vsjl6QBlbqgcUMJ8e4GPmR1dAUggglIwDU9RlmjnQiJJaAFqSMU5RowWc70vmbg0BDPWLeNUzGGuT/J0PLABg5XANpUZWiEqbXyMGQxEevnx+v4F3ddwRfcyazB4Cam6LVrQNje7ERGmwZVbDBrZsJuJejDfCaxHfQGYA2puIeMjjVsTP77IBsJGApxNUUNMAZAXqOoj4RgWNQ3YADomivpoFxWMqAAQI6PuC/yZACQg/tv6hYVADImPCPwKKwAfrAcFaNWCNgR9fEbFcCfj9C43696t5p1GvAvxF/A7wyKEoZ+An4h/TdjGYXpQj0PsJB3/QTAbTinICwi8QR0V4Kq0oJ+AuYs9ba/P0pxZFwDoZCF8wc0/s/hMEGAfr7FVJ7U0SsH0npW7GrwMcjnfaW/jYkWaybKPWeglI7PIzKSfIPrHhKQ5JQLUtc5ufrpZ0lCy7uX9DxGEtpSrWS66rHNgK2YHofjx51vy+xI+oqAJwnI/cCt38WNqRyGY4jHfRZCfN5diwVzqM86cFBnqsH+valWRyIfNMX1PtgdFzl2+Mt8u5Kpandz/MZi6/jr84l7FSHWA+v9jnaV7szL1Y1V8x13o5KVSaR/ECb+J9xlVZlp/59aegamYuef8DizlgawGBX+MAAAAASUVORK5CYII=">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2213%22%20fill%3D%22%23182b40%22%2F%3E%3Cpath%20fill%3D%22%23fafaf8%22%20d%3D%22M5%2014h17v3l-4.2.7%206.1%209.6%206.4-9.6L26%2017v-3h12v3l-3.3.8-8.8%2012.6%208%2012%203.6.8V46H21v-2.8l4.2-.7-6.5-10.1-6.6%2010%204.1.8V46H4v-2.8l3.5-.8%209.2-13.1L9%2017.8%205%2017zm35%200h19v3l-4.8.9V40c0%209.8-5.4%2014.3-13%2014.3-3.3%200-6.2-1.2-6.2-3.4%200-1.9%201.4-3.1%203.1-3.1%203.1%200%203.6%203.1%205.3%203.1%202.3%200%203.3-3.4%203.3-9.9V17.9L40%2017z%22%2F%3E%3C%2Fsvg%3E">
+  <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0BAMAAADP4xsBAAAAMFBMVEX6+vgYK0Cfpq5xfYiss7h8h5Ls7e3d3+AiNUmLlJ5FVGVbaHa6wMUwQVTM0NMYKz9+MGjuAAAACXBIWXMAAAsTAAALEwEAmpwYAAAEk0lEQVR42u2bz2tTMRzAy9SObrWYrttef+ynMBQUViaiA6EenBeR1YMHvezgQdTKFA89ePBdHOwgq55kCn2MiSBKKwz0IpsoUwayXepBkO5P2H/g1r6uyTdJX16SHhzJYYe89z7tPk3yTb7JC6C2lYBBG7QQesgIMWiDPtDooXZwd4xrgzZogzZog0aBnXaRh/5v16PscrJ2MQ6rCwh9HOUWgJ4JMEtn7WI/rH6A0EKAV4IGbdC+0LPs2yK1i4Owehuh61x0J0Bby5fpe75O2vWric9XsfpHN/bq5ldOsb7P48UtuqP/eUXc+rPBbdCn6vUPL+zXWe+u/SJM3j/+ljOG9OC3FeCYUKpVd4PagQ/NR063GJ5WMXQXYFj1/2kEfmKs+Ui2BbpC/YLNEq37tyXRhJEsy0cXkkQTRnIsHwVpNG4kzPARQdJowkiZ9pGTR6MMhs7TPtIKaNxIB+UjjBTQPCNcH+JojhHXR1kJjRsJAR8dSAlNGHFIH3k1NGFkm/ThKKJxI4cIHyGkiMaNBLdwH9uqaMLIGuaj8TkKaNxIN+bjEFJGJ/HwaDd9rKmjCSMjXj78oSsgjEWZQVEKDY2U2EFRBk0YKbg+6KAohSaNRDlBUQqdJAJ7iRMUpdCEkXOznKAoh8aN3Kr9vaMLnaRmiVldaMIILyhKoucAOqcPDY2U9aGBkcNII7pIoPM60VVRH77RcYIcQhrRpI/bGtHWbNu+dRS0PUcfugTQ+lrIAFxWh7ShU9To5OhCT9duXGBM/lTRiZqPcFzMiC90PZGQI1qgowe94K6IikJtxA860Rj8o0JG/KDnGoO/mBH/k+A06Dl5DehkMxjGRIz4XnDkqF7pqKNXsRXzuIARcXQvPjlICRgRR7/BJwciRoTRVpW4adrbiDA6TmZUBr2NCKOL5GQp4T2yiqLdDpgF40krI6LoGMwwzXkaEUWPw8WFtxFBtNvY8FuGvYwIolN0xs3TiCB6ml5sJb2MiKETrBxwxiP6iqGfsTKQFQ8jGDrNRw+zFp89HkaE0El2Tny1tZEYbxqOo3+zM7IeRoTQGfZivLe1kRTvYoCSWmi5+Mi3Qm9x0Etj9evfP4Fn5/EOGVm0+WibiV6eYm2t7HLPr8PdmksOYxqHbyMR6N4qeHzDDQzrzJ2oDTY6wkJTE2o3MdvH3oo6ghP6eQtXdXQfu1oH+hjIN2pEP9mvPqobvYnvQupFF4lMplb0OC9JUEcnJ0CZdPv+BLNM0suTveZu6z6zkOHlY9TRVU7b04Ce4TQQdXSCu2MrhV56edOm8j3wV5RCf9n7zRw4XIc0nGohN2mecuOPBNoNOj9Aj0mroxsztbBNnEgIazjmM0hsB/Xws67+0UWi91X4WUb/6OZwdHF3Ql5lRxg5dHN1E3Gss5wBVe4gGLZwCs6ydpiR9EGwcdYIntVyEGyTQb6LtKBjjGM1W3rQFnVMJpjVdTLuL0SfQLrQFnkuKfga6TvPlxjDN5vKWo8KWmcavu8tIt2nEAdWnl/5NvriPTLnVA0amZdakHmpxaANGpnXVA+ekCHTQg4W+h9nXxF+7Bk+4gAAAABJRU5ErkJggg==">
+  <style>
+    :root {
+      --paper: #fafaf8;
+      --ink: #182b40;
+      --text: #292927;
+      --muted: #605e59;
+      --link: #254f76;
+      --rule: #d9d8d1;
+      scroll-padding-top: 3.5rem;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      html {
+        scroll-behavior: smooth;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--paper);
+      color: var(--text);
+      font: 1.0625rem/1.7 Georgia, 'Times New Roman', Times, serif;
+    }
+
+    .container {
+      max-width: 56rem;
+      margin-inline: auto;
+      padding: 3.5rem 2.75rem 2.5rem;
+    }
+
+    h1, h2, h3 {
+      color: var(--ink);
+      font-weight: 400;
+      line-height: 1.25;
+    }
+
+    /* Masthead */
+    header {
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      column-gap: 1.875rem;
+    }
+
+    header img {
+      grid-column: 1;
+      grid-row: 1 / 3;
+      align-self: center;
+      width: 9rem;
+      height: auto;
+      border-radius: 0.5rem;
+    }
+
+    h1 {
+      align-self: end;
+      font-size: 2.5rem;
+      letter-spacing: -0.025em;
+    }
+
+    .subhead {
+      margin-top: 0.45rem;
+      color: var(--muted);
+      font-size: 1.0625rem;
+      font-style: italic;
+      line-height: 1.5;
+      text-wrap: balance;
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: underline;
+      text-decoration-color: #a5b4c1;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.18em;
+    }
+
+    a:hover {
+      color: var(--ink);
+      text-decoration-color: currentColor;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--link);
+      outline-offset: 4px;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 1;
+      background: var(--paper);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.1rem 1rem;
+      margin-top: 1.75rem;
+      border-block: 1px solid var(--rule);
+      padding-block: 0.2rem;
+      padding-inline: clamp(0.5rem, 2vw, 1rem);
+    }
+
+    nav a {
+      position: relative;
+      padding-block: 0.55rem;
+      font-size: 1rem;
+      color: var(--ink);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .nav-end {
+      display: contents;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      nav a:hover {
+        color: var(--link);
+      }
+    }
+
+    nav a:focus-visible, nav a[aria-current="location"] {
+      color: var(--link);
+    }
+
+    nav a[aria-current="location"]::after {
+      content: "";
+      position: absolute;
+      inset-inline: 0;
+      top: calc(50% + 0.68em);
+      height: 1px;
+      background: currentColor;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      nav a[aria-current="location"]::after {
+        animation: underline-in 160ms ease-out;
+      }
+
+      @keyframes underline-in {
+        from { transform: scaleX(0.55); opacity: 0.5; }
+      }
+    }
+
+    /* Text and section headings */
+    .section {
+      margin-top: 3rem;
+    }
+
+    .section, #contact {
+      scroll-margin-top: 1.5rem;
+    }
+
+    #about {
+      margin-top: 2.25rem;
+    }
+
+    h2 {
+      display: flex;
+      align-items: center;
+      gap: 1.15rem;
+      margin-bottom: 1.1rem;
+      font-size: 1.65rem;
+      letter-spacing: -0.015em;
+    }
+
+    h2::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--rule);
+    }
+
+    h3 {
+      margin: 1.7rem 0 0.65rem;
+      font-size: 1.25rem;
+      font-style: italic;
+    }
+
+    h2 + h3 {
+      margin-top: 0;
+    }
+
+    p {
+      margin-bottom: 1rem;
+      text-align: left;
+      text-wrap: pretty;
+    }
+
+    .contact-links {
+      font-size: 1rem;
+      line-height: 2;
+      color: var(--muted);
+      word-spacing: 0.1em;
+    }
+
+    #about a {
+      display: inline-block;
+      max-width: 100%;
+    }
+
+    .contact-links a {
+      white-space: nowrap;
+      word-spacing: normal;
+    }
+
+    /* Align dates with the first line of each entry. */
+    .section > ul {
+      list-style: none;
+      margin-bottom: 1rem;
+      line-height: 1.55;
+    }
+
+    li {
+      margin-bottom: 0.65rem;
+      text-wrap: pretty;
+    }
+
+    strong {
+      font-weight: 700;
+    }
+
+    li > strong:first-child, #teaching p strong {
+      color: var(--ink);
+      font-size: 0.94em;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+
+    #honours ul ul {
+      list-style: none;
+      margin: 0.3rem 0 0 1.25rem;
+    }
+
+    #honours li li {
+      display: grid;
+      grid-template-columns: 3.3em 1fr;
+      align-items: baseline;
+      margin-bottom: 0.25rem;
+    }
+
+    #honours li li:last-child {
+      margin-bottom: 0;
+    }
+
+    @media (min-width: 42rem) {
+      #honours { --date-width: 7.25rem; }
+      #teaching { --date-width: 12.5rem; }
+      #conferences { --date-width: 6.5rem; }
+
+      .section > ul > li {
+        display: flow-root;
+        padding-left: var(--date-width);
+      }
+
+      .section > ul > li > strong:first-child {
+        float: left;
+        margin-left: calc(-1 * var(--date-width));
+        line-height: 1.65;
+      }
+    }
+
+    /* Publications */
+    #publications {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+    }
+
+    .pub-note {
+      grid-column: 2;
+      grid-row: 1;
+      margin-left: 1rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+      font-style: italic;
+    }
+
+    #publications h3, .pub-summary, .pub-item {
+      grid-column: 1 / -1;
+    }
+
+    .pub-summary {
+      color: var(--muted);
+      font-size: 1rem;
+      font-style: italic;
+      line-height: 1.55;
+      text-wrap: balance;
+    }
+
+    .pub-item {
+      line-height: 1.55;
+      overflow-wrap: anywhere;
+    }
+
+    .pub-item + .pub-item {
+      margin-top: 1.4rem;
+    }
+
+    .pub-title {
+      display: block;
+      color: var(--ink);
+      font-size: 1.08rem;
+      font-weight: 700;
+      text-wrap: balance;
+    }
+
+    .pub-title + br {
+      display: none;
+    }
+
+    .pub-authors, .pub-venue {
+      font-size: 1rem;
+    }
+
+    .pub-venue {
+      color: var(--muted);
+    }
+
+    .pub-details, .pub-venue a {
+      display: inline-block;
+      max-width: 100%;
+    }
+
+    .footer-note {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--rule);
+      font-size: 0.9rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .back-to-top {
+      position: fixed;
+      right: 1.5rem;
+      bottom: 1.5rem;
+      display: grid;
+      place-items: center;
+      width: 2.75rem;
+      height: 2.75rem;
+      border: 1px solid var(--rule);
+      border-radius: 50%;
+      background: var(--paper);
+      color: var(--link);
+      cursor: pointer;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.2s, visibility 0.2s, border-color 0.2s;
+    }
+
+    .back-to-top.visible {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .back-to-top:hover {
+      border-color: currentColor;
+    }
+
+    .back-to-top svg {
+      width: 1.2rem;
+      height: 1.2rem;
+      stroke: currentColor;
+      stroke-width: 1.75;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    /* Keep the button in the navigation when the page has no room beside the text. */
+    @media (max-width: 60rem) {
+      nav {
+        padding-inline: 2.75rem;
+        column-gap: 0.5rem;
+      }
+
+      .back-to-top {
+        position: absolute;
+        right: 0;
+        top: 50%;
+        bottom: auto;
+        transform: translateY(-50%);
+        width: 2.25rem;
+        height: 2.25rem;
+        border: 0;
+      }
+    }
+
+    @media (max-width: 52rem) {
+      .subhead .university {
+        display: block;
+      }
+
+      .subhead .university .separator {
+        display: none;
+      }
+    }
+
+    @media (max-width: 48rem) {
+      .container {
+        padding: 2.25rem 1.75rem 3.5rem;
+      }
+
+      h1 {
+        font-size: 2.25rem;
+      }
+
+      .subhead {
+        margin-top: 0.75rem;
+        font-size: 1rem;
+      }
+    }
+
+    @media (max-width: 38rem) {
+      :root {
+        scroll-padding-top: 5.5rem;
+      }
+
+      body {
+        font-size: 1rem;
+        line-height: 1.65;
+      }
+
+      .container {
+        padding: 1.75rem 1.25rem 3.5rem;
+      }
+
+      header {
+        column-gap: 1.1rem;
+      }
+
+      header img {
+        width: 6.25rem;
+      }
+
+      h1 {
+        font-size: 2rem;
+      }
+
+      .subhead {
+        display: grid;
+        margin-top: 0.35rem;
+        font-size: clamp(0.8rem, 3.96vw, 1rem);
+        line-height: 1.45;
+      }
+
+      .subhead .separator, .contact-links .separator {
+        display: none;
+      }
+
+      .contact-links {
+        display: grid;
+        grid-template-columns: repeat(3, auto);
+        width: fit-content;
+        column-gap: clamp(1rem, 5vw, 2rem);
+        font-size: 0.9375rem;
+        line-height: 2.4;
+      }
+
+      .contact-links a {
+        white-space: normal;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 0 clamp(0.75rem, 5vw, 1.75rem);
+        margin-top: 1.25rem;
+        padding: 0.1rem 0;
+      }
+
+      .nav-end {
+        position: relative;
+        display: flex;
+        flex: 0 0 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: inherit;
+        padding-inline: 2.5rem;
+      }
+
+      nav a {
+        font-size: clamp(0.875rem, 4.4vw, 0.9375rem);
+        padding-block: 0.4rem;
+      }
+
+      .section {
+        margin-top: 2.4rem;
+      }
+
+      #about {
+        margin-top: 1.6rem;
+      }
+
+      h2 {
+        font-size: 1.5rem;
+        margin-bottom: 0.9rem;
+      }
+
+      h3 {
+        font-size: 1.15rem;
+      }
+
+      #publications h2 {
+        gap: 0.75rem;
+      }
+
+      .pub-note {
+        margin: 0 0 0.9rem 0.75rem;
+      }
+
+      .pub-title {
+        font-size: 1rem;
+      }
+
+      .pub-authors, .pub-venue {
+        font-size: 0.95rem;
+      }
+
+      .pub-venue a {
+        display: block;
+        width: fit-content;
+      }
+    }
+
+    @media (max-width: 22rem) {
+      header {
+        column-gap: 0.9rem;
+      }
+
+      header img {
+        width: 5.5rem;
+      }
+
+      h1 {
+        font-size: 1.8rem;
+      }
+
+      .contact-links {
+        grid-template-columns: repeat(2, auto);
+      }
+
+      #publications {
+        display: block;
+      }
+
+      .pub-note {
+        margin: -0.5rem 0 0.85rem;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <!-- header -->
+  <header>
+    <h1>Xintong Ji</h1>
+    <div class="subhead">
+      <span>PhD Candidate</span> <span class="separator">·</span>
+      <span>Department of Mathematics</span>
+      <span class="university"><span class="separator">·</span> University College London</span>
+    </div>
+    <img alt="Portrait of Xintong Ji" width="144" height="144"
+         src="data:image/jpeg;base64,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">
+  </header>
+
+  <!-- navigation -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#honours">Honours &amp; Awards</a>
+    <a href="#publications">Publications</a>
+    <div class="nav-end">
+      <a href="#teaching">Teaching</a>
+      <a href="#conferences">Conferences</a>
+      <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section">
+    <h2>About</h2>
+    <p>I am currently a visiting fellow at the Department of Applied Mathematics and Theoretical Physics (DAMTP), University of Cambridge, working with <a href="http://idabrahams.com" target="_blank">Prof I. David Abrahams</a>, and a PhD candidate in Applied Mathematics at University College London, supervised by <a href="https://www.homepages.ucl.ac.uk/~ucahhwi/" target="_blank">Prof Helen J. Wilson</a>. I commenced my PhD in December 2022 on a four-year fully funded studentship, directly following my bachelor's degree, and successfully passed my viva in November 2026.</p>
+    <p>I have broad interests in analytical and numerical methods in applied mathematics, particularly their applications to fluid mechanics and complex physical systems, with a focus on modelling underlying physical mechanisms.</p>
+    <p>For me, both breadth and depth are indispensable. I enjoy exploring a wide range of mathematical methods and ideas across different fields, drawing connections between them and combining insights from diverse approaches. I seek to understand not only the strengths and limitations of these approaches in specific problems, but also the underlying mathematical principles that determine their applicability. Rather than treating limitations simply as technical or numerical difficulties, I aim to uncover their mathematical origins and use these insights to develop more general and effective approaches through reformulation, synthesis, and generalisation.</p>
+    <p>During my undergraduate studies, I began participating in interdisciplinary research in 2018 and pursuing mathematical research in 2021. I was ranked among the top 5% of students in my cohort, placed in the top 1% of participants worldwide in the Mathematical Contest in Modeling, received scholarships and awards each year (more than 30 in total), and published a research paper.</p>
+    <p>Throughout my PhD, I have conducted mathematical research resulting in one publication in the <em>Journal of Fluid Mechanics</em> and three further manuscripts in preparation based on completed research; delivered more than 10 invited and contributed presentations at international conferences; and received awards and funding each year, including the David Crighton Fellowship (2026), Wren Fund (2025), QJMAM Fund (2024), and Lighthill Fund (2023). My PhD research exemplifies my approach to mathematical research: I developed novel mathematical frameworks by drawing on and integrating different analytical ideas, enabling the systematic treatment of problems and geometries that pose fundamental challenges to conventional approaches.</p>
+
+    <h3 id="contact">Contact</h3>
+    <p class="contact-links">
+      <a href="mailto:xintong.ji.22@ucl.ac.uk">Email</a> <span class="separator">&middot;</span>
+      <a href="https://orcid.org/0009-0008-1279-8917" target="_blank">ORCID</a> <span class="separator">&middot;</span>
+      <a href="https://scholar.google.com/citations?hl=en&user=tt89f0oAAAAJ" target="_blank">Google Scholar</a> <span class="separator">&middot;</span>
+      <a href="https://www.researchgate.net/profile/Xintong-Ji" target="_blank">ResearchGate</a> <span class="separator">&middot;</span>
+      <a href="http://linkedin.com/in/xintong-ji-a777a125a" target="_blank">LinkedIn</a> <span class="separator">&middot;</span>
+      <a href="https://profiles.ucl.ac.uk/91002-xintong-ji" target="_blank">UCL Profile</a>
+    </p>
+  </section>
+
+  <!-- ===== HONOURS & AWARDS ===== -->
+  <section id="honours" class="section">
+    <h2>Honours &amp; Awards</h2>
+    <ul>
+      <li><strong>2026:</strong> David Crighton Fellowship, DAMTP, University of Cambridge</li>
+      <li><strong>2025:</strong> Wren Fund Scholarship (for outstanding work in graduate studies at UCL)</li>
+      <li><strong>2024:</strong> QJMAM Fund for Applied Mathematics, QJMAM &amp; IMA</li>
+      <li><strong>2023:</strong> Lighthill Fund Scholarship (for outstanding work in graduate studies at UCL)</li>
+      <li><strong>2022:</strong> Four-year fully funded PhD studentship (Dean's Prize &amp; Teaching Assistantship), UCL</li>
+      <li><strong>2018&ndash;2022:</strong> 1 international, 2 national, 5 provincial, 19 school awards, including:
+        <ul role="list">
+          <li><strong>2022:</strong> Outstanding Graduate (top 5%)</li>
+          <li><strong>2020:</strong> Finalist (world top 1%) in Mathematical Contest in Modeling (team leader)</li>
+        </ul>
+      </li>
+      <li><strong>2018&ndash;2022:</strong> 7 academic scholarships, including the Top Award of Scholarship and the Award of Academic Competition Scholarship</li>
+      <li><strong>2006&ndash;2018:</strong> Provincial (once), Municipal (twice), District (three times), School (every year) Outstanding Student &amp; Student Leader</li>
+    </ul>
+  </section>
+
+  <!-- ===== PUBLICATIONS ===== -->
+  <section id="publications" class="section">
+    <h2>Publications</h2>
+    <p class="pub-summary">Two peer-reviewed journal articles and three further manuscripts, all as first author. The three manuscripts are based on completed research and will be submitted shortly.</p>
+    <p class="pub-note">* corresponding author</p>
+
+    <div class="pub-item">
+      <span class="pub-title">Theoretical analysis of Stokes flow through a sharp-cornered cross-slot</span><br>
+      <span class="pub-authors"><strong>Ji, X.</strong>*, Wilson, H. J. &amp; Luca, E.</span><br>
+      <span class="pub-venue"><em>Journal of Fluid Mechanics</em> <span class="pub-details"><strong>1026</strong>, A9 (2026).</span> <a href="https://doi.org/10.1017/jfm.2025.10999" target="_blank">DOI: 10.1017/jfm.2025.10999</a></span>
+    </div>
+
+    <div class="pub-item">
+      <span class="pub-title">On the stability of hydrostatic equilibrium in a uniform magnetic field with partial dissipation</span><br>
+      <span class="pub-authors"><strong>Ji, X.</strong> &amp; Bian, D.*</span><br>
+      <span class="pub-venue"><em>Mathematical Methods in the Applied Sciences</em> <span class="pub-details"><strong>45</strong>(8), 4312&ndash;4342 (2022).</span> <a href="https://doi.org/10.1002/mma.8042" target="_blank">DOI: 10.1002/mma.8042</a></span>
+    </div>
+
+    <h3>Manuscripts in preparation</h3>
+    <div class="pub-item">
+      <span class="pub-title">Stokes flow in junctions with corner singularities and an arbitrary number of branches</span><br>
+      <span class="pub-authors"><strong>Ji, X.</strong>* &amp; Wilson, H. J.</span>
+    </div>
+
+    <div class="pub-item">
+      <span class="pub-title">Stokes flow in cross-slot geometries with arbitrary inlet&ndash;outlet configurations</span><br>
+      <span class="pub-authors"><strong>Ji, X.</strong>* &amp; Wilson, H. J.</span>
+    </div>
+
+    <div class="pub-item">
+      <span class="pub-title">A mapping-based framework for Stokes flow in geometrically complex domains</span><br>
+      <span class="pub-authors"><strong>Ji, X.</strong>*, Wilson, H. J. &amp; Luca, E.</span>
+    </div>
+
+  </section>
+
+  <!-- ===== TEACHING ===== -->
+  <section id="teaching" class="section">
+    <h2>Teaching</h2>
+
+    <h3>Certification</h3>
+    <p><strong>2024:</strong> Associate Fellow of the Higher Education Academy (AFHEA), recognised by Advance HE (formerly the Higher Education Academy)</p>
+
+    <h3>Teaching experience</h3>
+    <p style="margin-bottom: 0.3rem;"><strong>2022&ndash;2026:</strong> Teaching Assistant, UCL Department of Mathematics</p>
+    <p style="font-size: 0.9rem; color: #5a5752; margin-bottom: 0.2rem;">Total Working Hours: 578.5 hrs = 167 hrs (2022/23) + 160 hrs (2023/24) + 120 hrs (2024/25) + 131.5 hrs (2025/26)</p>
+    <p style="font-size: 0.9rem; color: #5a5752; margin-bottom: 0.5rem;">Total Teaching Hours: 232.5 hrs = 33 hrs (2022/23) + 55 hrs (2023/24) + 64 hrs (2024/25) + 80.5 hrs (2025/26)</p>
+    <ul>
+      <li><strong>2025/26 Term 2:</strong> Tutor of MATH0011 &mdash; Mathematical Methods 2 (teaching)</li>
+      <li><strong>2025/26 Term 2:</strong> Tutor of MATH0078 &mdash; Asymptotic Approximation Methods (marking)</li>
+      <li><strong>2025/26 Terms 1 &amp; 3:</strong> Tutor of MATH0013 &mdash; Complex Analysis (teaching, marking, invigilation)</li>
+      <li><strong>2025/26 Terms 1 &amp; 3:</strong> Tutor of MATH0015 &mdash; Fluid Mechanics (teaching, marking)</li>
+      <li><strong>2024/25 Terms 1&ndash;3:</strong> Tutor of MATH0010 &mdash; Mathematical Methods 1 (teaching, marking)</li>
+      <li><strong>2024/25 Terms 1 &amp; 3:</strong> Tutor of MATH0008 &mdash; Applied Mathematics (teaching, asynchronous online Q&amp;A, marking)</li>
+      <li><strong>2023/24 Term 3:</strong> Tutor of MATH0040 &mdash; Mathematics for Science 1 (marking)</li>
+      <li><strong>2023/24 Term 3:</strong> Tutor of MATH0045 &mdash; Calculus and Linear Algebra (marking)</li>
+      <li><strong>2023/24 Term 2:</strong> Tutor of MATH0043 &mdash; Mathematics for Physics and Astronomy (marking)</li>
+      <li><strong>2023/24 Term 1:</strong> Tutor of MATH0015 &mdash; Fluid Mechanics (100 hrs: teaching, marking)</li>
+      <li><strong>2022/23 Terms 2&ndash;3:</strong> Tutor of MATH0009 &mdash; Newtonian Mechanics (teaching, marking)</li>
+      <li><strong>2022/23 Term 1:</strong> Tutor of MATH0008 &mdash; Applied Mathematics (marking)</li>
+    </ul>
+
+    <h3>Professional teaching training</h3>
+    <ul>
+      <li><strong>2023:</strong> Core Teaching Skills Course, UCL</li>
+      <li><strong>2023:</strong> Teaching Associate Programme, UCL</li>
+      <li><strong>2022:</strong> Teaching Undergraduates Mathematics Course, UCL</li>
+    </ul>
+  </section>
+
+  <!-- ===== CONFERENCES ===== -->
+  <section id="conferences" class="section">
+    <h2>Conferences</h2>
+
+    <h3>Invited talk</h3>
+    <ul>
+      <li><strong>Dec 2026:</strong> <em>London Fluids Colloquium</em>, Imperial College London, London, United Kingdom</li>
+    </ul>
+
+    <h3>Contributed talks</h3>
+    <ul>
+      <li><strong>Sep 2026:</strong> <em>Mathematical Fluid Mechanics 2026</em>, University of Strathclyde, Glasgow, United Kingdom</li>
+      <li><strong>May 2026:</strong> <em>Non-Newtonian Flow in Porous Media 2026</em>, Institut des &Eacute;tudes Scientifiques, Carg&egrave;se, Corsica, France</li>
+      <li><strong>Mar 2026:</strong> <em>British Applied Mathematics Colloquium 2026</em>, University of East Anglia, Norwich, United Kingdom</li>
+      <li><strong>Sep 2025:</strong> <em>United Kingdom Fluids Conference 2025</em>, University of Liverpool, Liverpool, United Kingdom</li>
+      <li><strong>Apr 2024:</strong> <em>Annual European Rheology Conference 2024</em>, University of Leeds, Leeds, United Kingdom</li>
+      <li><strong>Nov 2023:</strong> <em>UCL Mathematics Postgraduate Seminar</em>, University College London, London, United Kingdom</li>
+      <li><strong>Oct 2023:</strong> <em>United Kingdom Fluids Conference 2023</em>, University of Strathclyde, Glasgow, United Kingdom</li>
+    </ul>
+
+    <h3>Poster presentations</h3>
+    <ul>
+      <li><strong>Jul 2024:</strong> <em>Isaac Newton Institute for Mathematical Sciences &mdash; 'The mathematics of multiphase flows with applications' programme</em>, University of East Anglia, Norwich, United Kingdom</li>
+      <li><strong>Jun 2024:</strong> <em>10th International Bifurcations and Instabilities in Fluid Dynamics Symposium</em>, The University of Edinburgh, Edinburgh, United Kingdom</li>
+      <li><strong>Jun 2024:</strong> <em>Institute of Physics Advanced School in Liquids and Complex Fluids</em>, Institute of Physics, London, United Kingdom</li>
+    </ul>
+  </section>
+
+  <!-- footer -->
+  <div class="footer-note">
+    <span>&copy; Xintong Ji &middot; Department of Mathematics, UCL, Gower Street, London, WC1E 6BT</span><br>
+    <span style="font-size: 0.8rem;">Last updated December 2026</span>
+  </div>
+
+</div>
+
+  <script>
+    (function() {
+      const nav = document.querySelector('nav');
+      const links = Array.from(nav.querySelectorAll('a'));
+      const sections = links.map(link => document.getElementById(link.hash.slice(1)));
+      const btn = document.getElementById('backToTop');
+      let activeLink;
+      let sectionOffset;
+      let ticking = false;
+      let navigationTimer;
+      let lastDistance;
+
+      function setActiveLink(link) {
+        if (link === activeLink) return;
+        if (activeLink) activeLink.removeAttribute('aria-current');
+        activeLink = link;
+        activeLink.setAttribute('aria-current', 'location');
+      }
+
+      // Start measuring after the click, as the previous scroll may still have a frame queued.
+      function showDestination(link, distance = Infinity) {
+        setActiveLink(link);
+        lastDistance = distance;
+        clearTimeout(navigationTimer);
+        // Fall back to the visible section if the browser stops short of the target.
+        navigationTimer = setTimeout(function() {
+          navigationTimer = null;
+          updateScrollState();
+        }, 180);
+      }
+
+      function updateScrollState() {
+        ticking = false;
+        btn.classList.toggle('visible', window.scrollY > 300);
+        const atBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 1;
+        let index = sections.length - 1;
+        while (!atBottom && index > 0 && sections[index].getBoundingClientRect().top > sectionOffset) {
+          index--;
+        }
+        // Skip intermediate sections until we arrive or the scroll reverses.
+        if (navigationTimer) {
+          const target = sections[links.indexOf(activeLink)];
+          const distance = Math.abs(target.getBoundingClientRect().top - sectionOffset);
+          if (links[index] !== activeLink && distance <= lastDistance) {
+            showDestination(activeLink, distance);
+            return;
+          }
+          clearTimeout(navigationTimer);
+          navigationTimer = null;
+        }
+        setActiveLink(links[index]);
+      }
+
+      // The navigation can wrap to two or more lines on narrow screens.
+      function measureNav() {
+        const height = nav.offsetHeight;
+        document.documentElement.style.scrollPaddingTop = height + 'px';
+        sectionOffset = height + parseFloat(getComputedStyle(sections[0]).scrollMarginTop) + 1;
+        updateScrollState();
+      }
+
+      measureNav();
+      if ('ResizeObserver' in window) new ResizeObserver(measureNav).observe(nav);
+      window.addEventListener('resize', measureNav);
+      nav.addEventListener('click', function(event) {
+        const link = event.target.closest('a');
+        if (!link || event.defaultPrevented || event.button !== 0 ||
+            event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        showDestination(link);
+      });
+      window.addEventListener('scroll', function() {
+        if (!ticking) {
+          ticking = true;
+          window.requestAnimationFrame(updateScrollState);
+        }
+      }, { passive: true });
+
+      btn.addEventListener('click', function() {
+        showDestination(links[0]);
+        window.scrollTo({ top: 0 });
+        if (window.location.hash) {
+          const url = new URL(window.location.href);
+          url.hash = '';
+          history.replaceState(history.state, '', url);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
